@@ -1,16 +1,24 @@
 # Parcheggio libero
 
 App desktop (Tkinter) che, da un video GoPro girato in bici, crea in automatico un reel 4:5 con i
-parcheggi irregolari (ciclabile, marciapiede, attraversamenti). Usabile anche come skill per LLM, basta copiare ./montaggio-parcheggi dentro la cartella .skills
+parcheggi irregolari (ciclabile, marciapiede, attraversamenti). Usabile anche come skill per LLM, basta copiare ./montaggio-parcheggi dentro la cartella .skills.
+
+Compatibile con claude code o un provider openai compatibile. 
 
 ## Requisiti
 - [uv](https://docs.astral.sh/uv/)
 - [ffmpeg](https://www.ffmpeg.org/)
 
+## Setup
+```
+uv venv
+source .venv/bin/activate
+uv sync
+```
+
 ## Avvio
 
 ```bash
-uv sync
 uv run parcheggio-libero      # oppure: uv run python main.py
 ```
 
